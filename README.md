@@ -1,77 +1,82 @@
 # Hi, I'm Nik Berginc! 👋
 
-**Computer Science Student | Python • Computer Vision • Robotics**
-
+**Computer Science Student | AI • Robotics • Software Development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Robotics](https://img.shields.io/badge/Robotics-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-253B80?style=flat-square&logo=ultralytics&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
+## About Me
 
-I'm a computer science student from Slovenia, interested in software development, computer vision, AI, and robotics.
+I'm a computer science student from Slovenia with an interest in artificial intelligence, software development, robotics and engineering.
 
-Python is my main programming language, but I also work with Java, HTML, and CSS. I enjoy building projects that range from simple desktop applications to computer vision systems and experiments involving hardware.
+Python is my primary programming language, but I also work with Java, HTML, CSS and SQL. I particularly enjoy developing projects that connect software with the physical world.
 
-I use GitHub to share my projects and document how my programming skills have developed over time.
+I use GitHub to share my projects, document my experiments and track my development as a programmer.
 
 ## Currently Working On
 
-**TB (Track Buddy)** — A human-tracking robotic system combining YOLO object detection, Python, Arduino, and motor control.
+**TB (Track Buddy)** — A human-tracking robotic system combining computer vision, YOLO, Arduino and motor control.
 
-**Okey System** — A local AI voice assistant using speech recognition, text-to-speech, and locally running language models.
-
-**Web Development** — Building websites with HTML and CSS while developing my frontend skills.
+**S.A.M. (Single Autonomous Model)** — A local conversational AI assistant focused on voice interaction, personality, memory and locally running language models.
 
 ## Selected Projects
 
-These are some of the projects I've developed:
-
 | Project | Description |
 |---|---|
-| [YOLO Human Tracking](https://github.com/nikberginc/YOLO-Human-Tracking) | Real-time human detection, target selection, and position-based tracking using YOLOv8. |
+| [DoorWatch](https://github.com/nikberginc/DoorWatch) | A wireless door monitoring system combining Arduino, ultrasonic sensing, Bluetooth, Python and a custom-designed enclosure. |
+| [YOLO Human Tracking](https://github.com/nikberginc/YOLO-Human-Tracking) | Real-time human detection, target selection and position-based tracking using YOLO. |
 | [Face Matching & Analysis](https://github.com/nikberginc/Face-Matching-Analyzer) | Face matching across images with age-group and gender-category estimation. |
-| [Webcam Face Detection](https://github.com/nikberginc/Webcam-Face-Detection) | Real-time face detection and classification using OpenCV DNN. |
+| [Webcam Face Detection](https://github.com/nikberginc/Webcam-Face-Detection) | Real-time face detection using OpenCV DNN. |
 | [Image Similarity Checker](https://github.com/nikberginc/Image-Similarity-Checker) | Image comparison using perceptual hashing and Hamming distance. |
-| [Log-In](https://github.com/nikberginc/Log-In) | A Java command-line registration and login system with SHA-256 password hashing. |
+| [Log-In](https://github.com/nikberginc/Log-In) | A Java command-line registration and login system. |
 | [NutshellMusic](https://github.com/nikberginc/NutshellMusic) | A Python desktop music player built with Tkinter and Pygame. |
 
-My repositories also include smaller utilities and earlier experiments. I've kept these projects to show my progress, including their original implementations and documented limitations.
+My repositories also contain earlier experiments and smaller utilities that reflect my progress as a developer.
 
 ## Technologies & Tools
 
-### Programming Languages
-- **Python** — My primary language for personal projects, automation, and computer vision.
-- **Java** — School coursework and application development.
-- **HTML & CSS** — Website structure, layouts, and styling.
+**Programming Languages**
+- Python
+- Java
+- SQL
+- HTML & CSS
 
-### Libraries & Technologies
-- OpenCV, YOLO, NumPy
-- Tkinter, SQLite
-- Arduino and serial communication
-- Local AI models and APIs
+**Artificial Intelligence & Software**
+- Local large language models
+- Computer vision
+- OpenCV, YOLO and NumPy
+- Tkinter and SQLite
 
-### Development Tools
+**Hardware & Engineering**
+- Arduino
+- Sensors, motor control and serial communication
+- Bluetooth communication
+- 3D modelling and design
+
+**Development Tools**
 - Visual Studio Code
 - NetBeans
 - Git & GitHub
 - Arduino IDE
+- Autodesk Fusion 360
 
-## Learning & Interests
+## Interests
 
-I'm currently improving my skills in:
-
-- Python programming and software architecture
-- Computer vision and AI
-- Cybersecurity and networking
-- Robotics and hardware integration
-- Web development
-
-I'm also interested in exploring C++ and lower-level programming in the future.
+- Artificial intelligence and local AI systems
+- Robotics and automation
+- Computer vision
+- Software architecture and algorithms
+- Mechanical design and 3D printing
+- Embedded systems
 
 ## Goals
 
-My long-term goal is to work professionally in software development and continue building projects that combine software with real-world applications.
+My long-term goal is to develop intelligent systems
+that combine software, artificial intelligence and
+physical engineering to solve real-world problems.
 
-I'm particularly interested in computer vision, AI systems, and robotics.
+I'm particularly interested in the intersection of
+computer science, robotics and mechatronics.
